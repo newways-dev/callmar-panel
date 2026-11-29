@@ -37,6 +37,9 @@ export const AvatarsSlider = () => {
     slidesToShow: 6,
     prevArrow: <PrevArrow onClick={() => {}} />,
     nextArrow: <NextArrow onClick={() => {}} />,
+    responsive: [
+      { breakpoint: 560, settings: { slidesToShow: 3, slidesToScroll: 3 } },
+    ],
   }
 
   const handleClick = (index: number) => {

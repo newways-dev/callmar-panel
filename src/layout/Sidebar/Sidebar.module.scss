@@ -6,27 +6,24 @@
   flex-direction: column;
 
   .logo {
-    margin-top: 50px;
+    margin-top: 32px;
   }
 
   .buttons {
     width: 100%;
-    margin-top: 70px;
+    margin-top: 48px;
     display: flex;
     flex-direction: column;
 
     .button {
-      height: 60px;
+      height: 52px;
       background: none;
 
       font-weight: 700;
-      font-size: 24px;
-      line-height: 28px;
+      font-size: 17px;
+      line-height: 24px;
       color: var(--white);
-
-      @media screen and (max-width: 1440px) {
-        font-size: 16px;
-      }
+      cursor: pointer;
 
       border-bottom: 3px solid var(--dark-purple);
     }

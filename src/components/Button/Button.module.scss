@@ -23,18 +23,18 @@
   color: #fff;
   border: none;
 
+  min-height: 40px;
   font-weight: 700;
-  font-size: 24px;
-  line-height: 28px;
+  font-size: 14px;
+  line-height: 20px;
 
-  @media screen and (max-width: 1440px) {
-    font-size: 14px;
+  > div {
+    display: flex;
   }
 
   svg {
-    margin-top: 7px;
-    width: 32px;
-    height: 32px;
+    width: 18px;
+    height: 18px;
     path {
       stroke: #fff;
     }

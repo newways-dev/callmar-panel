@@ -1,19 +1,18 @@
 .range {
-  width: 90%;
-  padding-top: 5px;
-  padding-bottom: 20px;
+  width: 100%;
+  padding: 6px 14px 18px 4px;
 
   .values {
-    padding: 0 100px;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
     font-weight: 700;
-    font-size: 18px;
-    line-height: 21px;
+    font-size: 14px;
+    line-height: 18px;
     color: var(--red);
 
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
+    gap: 12px;
   }
 
   .inputRange {
@@ -25,22 +24,18 @@
     .track {
       display: flex;
       align-items: center;
-      background-color: #c4c4c4;
-      height: 8px;
+      background-color: #d3ced8;
+      height: 6px;
       border-radius: 5px;
     }
 
     .track:nth-child(2) {
-      display: flex;
-      align-items: center;
       background-color: var(--red);
-      height: 8px;
-      border-radius: 5px;
     }
 
     .thumb {
-      width: 20px;
-      height: 20px;
+      width: 18px;
+      height: 18px;
       background: var(--red);
       border-radius: 50%;
       cursor: pointer;

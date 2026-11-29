@@ -23,7 +23,7 @@ Admin dashboard for **Callmar**, a callback-widget service: a visitor leaves a p
 | **Statistics** | Calls and widget views per day on a responsive chart |
 | **Payment** | Tariff and payment screens |
 
-It is also responsive (the sidebar collapses into a menu on narrow screens and tables scroll horizontally) and bilingual: an **EN / RU** switch in the header changes every text, date and time format, and the choice is remembered. A link such as `/calls?lng=ru` opens the app directly in Russian.
+It is also responsive (on narrow screens the sidebar collapses into a menu, tables turn into cards and the settings stack in one column) and bilingual: an **EN / RU** switch in the header changes every text, date and time format, and the choice is remembered. A link such as `/calls?lng=ru` opens the app directly in Russian.
 
 ## Screenshots
 
@@ -120,6 +120,7 @@ The original delivery worked but had gaps I would not leave today:
 - **`Widget` component:** four nested ternary chains with 24 image imports replaced by a typed lookup table.
 - **Statistics chart** now fills its container instead of using a window-size hack, and no longer gets clipped.
 - **Layout fix on phones:** an empty grid row was stretching and pushing the content down.
+- **Visual refresh,** keeping the client's colours, logo and structure: one style for cards, buttons and fields across all screens, buttons that grow with their text in both languages, dialogs that cover the window and scroll on small screens, call and widget tables that turn into cards on narrow screens, a preview that fills the window and has a way back, a styled 404 page, and fixes such as a close button on sign up that did nothing.
 - **Cleanup:** dead code, an unused hook, a duplicate lockfile, real-looking placeholder addresses replaced with `example.com` ones, and a CI workflow added.
 
 ## Known limitations

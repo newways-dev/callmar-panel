@@ -1,17 +1,8 @@
 .sidebarSettings {
-  max-width: 480px;
-  min-width: 400px;
   width: 100%;
-
-  @media screen and (max-width: 1400px) {
-    max-width: 400px;
-    min-width: 340px;
-  }
-
   height: 100%;
+  overflow-y: auto;
 
-  max-height: 100vh;
-  overflow-y: scroll;
-
-  backdrop-filter: blur(12px);
+  background: var(--background);
+  border-right: 1px solid var(--line);
 }

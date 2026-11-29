@@ -1,79 +1,58 @@
 .badge {
   display: flex;
   align-items: center;
-  justify-content: left;
+  justify-content: flex-start;
   gap: 10px;
 
-  padding-left: 12px;
-  border-radius: 5px;
+  width: 230px;
+  max-width: 100%;
+  min-height: 32px;
+  padding: 5px 12px;
+  border-radius: 6px;
+
+  > div {
+    flex-shrink: 0;
+    display: flex;
+  }
 }
 
 .title {
   font-weight: 400;
-  font-size: 18px;
-  line-height: 21px;
-
-  @media screen and (max-width: 1440px) {
-    font-size: 14px;
-  }
+  font-size: 14px;
+  line-height: 18px;
+  text-align: left;
 }
 
 .success {
   background: var(--success);
   color: #fff;
-
-  width: 190px;
-  height: 30px;
 }
 
 .search,
-.instruction {
-  background: #d1d1d1;
+.instruction,
+.code,
+.copy {
+  background: #e4e1e7;
   color: var(--gray);
-
-  width: 268px;
-  height: 30px;
-
-  @media screen and (max-width: 1450px) {
-    width: 230px;
-  }
 }
 
 .alert {
   background: var(--alert);
   color: #fff;
-  width: 220px;
-  height: 30px;
 
   svg {
-    margin-top: 3px;
     width: 17px;
     height: 17px;
     fill: #fff;
   }
 }
 
-.code,
-.copy {
-  background: #d1d1d1;
-  color: var(--gray);
-  width: 156px;
-  height: 30px;
-}
-
 .settings {
   cursor: pointer;
-  width: 240px;
-  height: 35px;
+  justify-content: center;
+  width: auto;
+  min-width: 190px;
+  min-height: 38px;
   color: #fff;
   background: var(--red);
-
-  @media screen and (max-width: 1450px) {
-    width: 200px;
-  }
-
-  svg {
-    margin-left: 10px;
-    margin-top: 3px;
-  }
 }

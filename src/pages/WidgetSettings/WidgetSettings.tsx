@@ -1,4 +1,7 @@
+import clsx from 'clsx'
 import { ChangeEvent, useState } from 'react'
+import { Link } from 'react-router-dom'
+import inputStyles from '../../components/Input/Input.module.scss'
 import { useTranslation } from 'react-i18next'
 import { ColorsList, Input, Select, Toggle } from '../../components'
 import { SelectWrapper } from '../../components/SelectWrapper/SelectWrapper'
@@ -38,6 +41,9 @@ export const WidgetSettings = () => {
       <div className={styles.previewMode}>
         <p>{t('Режим предпросмотра')}</p>
         <p className={styles.url}>http://example-shop.com</p>
+        <Link to='/widgets' className={styles.back}>
+          {t('К списку виджетов')}
+        </Link>
       </div>
       <div className={styles.container}>
         <div className={styles.sidebarWrapper}>
@@ -123,10 +129,11 @@ export const WidgetSettings = () => {
                   <p className={styles.settingTitle}>
                     {t('Текст в нерабочее время:')}
                   </p>
-                  <Input
+                  <textarea
                     value={noWorkText}
                     onChange={(e) => setNoWorkText(e.target.value)}
-                    type='main'
+                    className={clsx(inputStyles.main, styles.area)}
+                    rows={3}
                   />
                 </div>
                 <div className={styles.buttonText}>

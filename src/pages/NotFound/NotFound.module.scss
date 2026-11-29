@@ -1,0 +1,39 @@
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 24px;
+  text-align: center;
+  color: #fff;
+  background: var(--purple);
+
+  img {
+    max-width: 96px;
+    margin-bottom: 8px;
+  }
+
+  .code {
+    font-weight: 900;
+    font-size: 64px;
+    line-height: 72px;
+  }
+
+  h1 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  a {
+    margin-top: 16px;
+    padding: 11px 24px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 20px;
+    background: var(--red);
+    border-radius: 6px;
+  }
+}

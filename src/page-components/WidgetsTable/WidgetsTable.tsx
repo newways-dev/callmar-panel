@@ -1,7 +1,7 @@
 import clsx from 'clsx'
 import { useState, DetailedHTMLProps, HTMLAttributes } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Badge, Button, Lable, Toggle } from '../../components'
+import { Badge, Button, Toggle } from '../../components'
 import { DemoWidget, demoWidgets } from '../../helpers/demoData'
 import { Buttons } from '../../types/buttons'
 import { BadgeType } from '../../types/badge'
@@ -30,7 +30,6 @@ const WidgetRow = ({ widget }: { widget: DemoWidget }) => {
       </Cell>
       <Cell className={styles.widget}>
         <div>
-          <Lable mode={toggle} />
           <Toggle
             onClick={() => setToggle(toggle === 'off' ? 'on' : 'off')}
             mode={toggle}

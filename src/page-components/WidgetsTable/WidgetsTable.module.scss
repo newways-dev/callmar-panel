@@ -1,103 +1,87 @@
 .widgetsTable {
   position: relative;
-  padding-bottom: 10px;
+  overflow-x: auto;
 
-  // overflow-x: scroll;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
 
   .top {
-    font-weight: 700;
-    font-size: 18px;
-    line-height: 21px;
-    color: var(--gray);
-
     display: grid;
-    grid-template-columns: 224px 410px 380px 375px 130px;
+    grid-template-columns:
+    minmax(150px, 1fr) minmax(250px, 1.3fr) minmax(210px, 1.1fr)
+    minmax(120px, 0.8fr) 110px;
+  min-width: 840px;
+    border-bottom: 1px solid var(--line);
 
-    @media screen and (max-width: 1440px) {
-      font-size: 14px;
-    }
-
-    @media screen and (max-width: 1450px) {
-      grid-template-columns: 120px 270px 250px minmax(270px, 1fr) 120px;
-    }
-
-    @media screen and (max-width: 790px) {
-      grid-template-columns: 100px 255px 230px minmax(250px, 1fr) 110px;
-    }
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--muted);
 
     span {
-      &:not(:first-child) {
-        padding: 0 50px;
-      }
+      padding: 14px 10px;
       text-align: center;
     }
   }
 
   .rowsWrapper {
     .rows {
-      margin-top: 7px;
-      overflow-x: scroll;
-      height: 55vh;
-      background: var(--table);
-
       .row {
-        max-height: 140px;
-        height: 100%;
-
-        &:first-child {
-          .website,
-          .settings,
-          .status,
-          .widget,
-          .delete {
-            border-top: 3px solid var(--border);
-          }
+        &:not(:last-child) {
+          border-bottom: 1px solid var(--line);
         }
 
-        .website {
-          padding-top: 18px;
-          padding-left: 18px;
-          text-align: left;
-        }
+        // the cells share one background and one line, drawn by the row
+        > div {
+          min-height: 128px;
+          padding: 16px 10px;
+          background: none;
+          border: none;
 
-        .status {
-          padding-top: 12px;
-          padding-left: 44px;
-
-          display: flex;
-          flex-direction: column;
-          align-items: flex-start;
-          gap: 12px;
-
-          @media screen and (max-width: 1450px) {
-            padding-left: 15px;
-          }
-        }
-
-        .settings {
-          padding-top: 30px;
-          display: flex;
-          justify-content: center;
-        }
-
-        .widget {
-          padding: 0 20px;
-          padding-top: 30px;
-
-          div {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 20px;
-            height: 40px;
-          }
-        }
-
-        .delete {
           display: flex;
           align-items: center;
           justify-content: center;
         }
+
+        .website {
+          font-size: 16px;
+          line-height: 22px;
+          word-break: break-word;
+        }
+
+        .status {
+          flex-direction: column;
+          gap: 8px;
+        }
+
+        .widget div {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  @media screen and (max-width: 1099px) {
+    .top {
+      display: none;
+    }
+
+    .rowsWrapper .rows .row {
+      grid-template-columns: minmax(0, 1fr);
+      min-width: 0;
+      min-height: 0;
+      padding: 12px 0;
+
+      > div {
+        min-height: 0;
+        padding: 8px 16px;
+      }
+
+      .website {
+        font-weight: 700;
       }
     }
   }

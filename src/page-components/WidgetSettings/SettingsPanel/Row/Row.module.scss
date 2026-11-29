@@ -1,31 +1,35 @@
 .row {
   display: grid;
-  grid-template-columns: 370px 1fr;
-  gap: 30px;
-
-  &:not(:last-child) {
-    margin-bottom: 50px;
-  }
-
-  @media screen and (max-width: 1550px) {
-    grid-template-columns: 150px 1fr;
-  }
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 28px;
+  margin-bottom: 26px;
 
   .left {
+    padding-top: 6px;
     font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-    justify-content: right;
-    text-align: right;
-
-    @media screen and (max-width: 1100px) {
-      font-size: 14px;
-    }
+    font-size: 15px;
+    line-height: 22px;
   }
 
   .right {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  @media screen and (max-width: 1200px) {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  @media screen and (max-width: 790px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+
+    .left {
+      padding-top: 0;
+    }
   }
 }

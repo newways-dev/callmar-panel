@@ -1,6 +1,8 @@
 .settings {
-  background: url('../../../assets/images/background.png') no-repeat;
+  background: url('../../../assets/images/background.png') center / cover;
   width: 100%;
+  min-height: 100vh;
+  padding: 72px 16px 40px;
 
   position: relative;
 
@@ -22,10 +24,9 @@
     align-items: center;
 
     .heading {
-      padding-top: 30px;
       font-weight: 700;
-      font-size: 32px;
-      line-height: 56px;
+      font-size: 28px;
+      line-height: 36px;
       text-align: center;
       color: #fff;
     }
@@ -33,32 +34,30 @@
 
   .options {
     display: flex;
-    align-items: flex-start;
-    gap: 50px;
-    margin-top: 40px;
+    align-items: stretch;
+    justify-content: center;
+    gap: 32px;
+    width: 100%;
+    max-width: 900px;
+    margin-top: 32px;
 
-    @media screen and (max-width: 970px) {
+    @media screen and (max-width: 900px) {
       flex-direction: column;
+      align-items: center;
     }
-
-    padding-bottom: 70px;
 
     .option {
       position: relative;
       max-width: 435px;
       min-height: 500px;
-      max-height: 500px;
-      height: 100%;
+      overflow: hidden;
       width: 100%;
       background: #ffffff;
       border: 2px solid #ffffff;
       box-shadow: inset 0px 0px 20px -1px rgba(0, 0, 0, 0.5);
-      border-radius: 5px;
+      border-radius: 14px;
 
-      padding-top: 20px;
-      padding-left: 40px;
-      padding-right: 40px;
-      padding-bottom: 40px;
+      padding: 20px 32px 40px;
 
       display: flex;
       flex-direction: column;
@@ -86,12 +85,14 @@
 
       .settingButton {
         margin-top: 30px;
-        font-weight: 600;
+        font-weight: 700;
+        font-size: 14px;
         color: #fff;
-        border-radius: 5px;
+        border-radius: 6px;
         background: var(--red);
-        min-height: 38px;
-        width: 200px;
+        min-height: 42px;
+        min-width: 200px;
+        padding: 8px 20px;
       }
 
       .desc {
@@ -138,6 +139,9 @@
         z-index: 2;
         position: absolute;
         bottom: 40px;
+        left: 0;
+        right: 0;
+        padding: 0 22px;
         .saveTime,
         .leavePhone {
           padding-left: 15px;
@@ -159,8 +163,9 @@
           gap: 10px;
           input {
             outline: 0;
-            height: 38px;
+            height: 40px;
             width: 200px;
+            min-width: 0;
             padding-left: 10px;
             background: #ffffff;
             border: 3px solid var(--red);
@@ -171,8 +176,9 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            height: 38px;
-            width: 40px;
+            flex-shrink: 0;
+            height: 40px;
+            width: 44px;
             background: var(--red);
             border-radius: 5px;
             svg {

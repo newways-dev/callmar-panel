@@ -1,83 +1,76 @@
 .workTimeTable {
-  border-left: 3px solid var(--border);
-  border-right: 3px solid var(--border);
-  margin-bottom: 80px;
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
 
+  .top,
   .row {
-    .cell {
-      min-height: 40px;
+    display: grid;
+    grid-template-columns:
+      minmax(150px, 0.8fr) minmax(210px, 1fr)
+      minmax(0, 1.8fr);
+  }
 
-      &:not(:first-child) {
-        display: flex;
-        align-items: center;
-        padding-left: 25px;
+  .top {
+    background: var(--soft);
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 18px;
+    color: var(--muted);
+
+    > span,
+    > div {
+      padding: 12px 16px;
+    }
+
+    > div {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px 16px;
+
+      .preview {
+        font-weight: 500;
+        color: var(--red);
       }
     }
   }
 
-  .top {
-    min-height: 40px;
-    height: 100%;
+  .row {
+    border-top: 1px solid var(--line);
+    text-align: left;
 
-    display: grid;
-    grid-template-columns: 200px 280px 1fr;
-    align-items: center;
+    .cell {
+      min-width: 0;
+      min-height: 0;
+      padding: 12px 16px;
+      background: none;
+      border: none;
 
-    border-top: 3px solid var(--border);
-    border-bottom: 3px solid var(--border);
-
-    span {
-      height: 100%;
-      display: flex;
-      align-items: center;
-
-      border-right: 3px solid var(--border);
-
-      padding-left: 30px;
-      font-weight: 900;
-      font-size: 18px;
-      line-height: 150%;
-    }
-
-    div {
-      height: 100%;
-      padding-right: 30px;
-
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-
-      .settingsTime {
-        border-right: none;
+      &:not(:first-child) {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
       }
 
-      .preview {
-        border-right: none;
-
-        &:last-child {
-          font-weight: 400;
-          font-size: 18px;
-          line-height: 150%;
-          color: var(--red);
-        }
+      &:last-child {
+        align-items: stretch;
       }
     }
   }
 
   .weekDays {
-    padding-top: 14px;
-    padding-bottom: 14px;
-    padding-left: 20px;
     list-style: none;
     display: flex;
-    align-items: flex-start;
     flex-direction: column;
+    gap: 4px;
 
     span {
-      font-weight: 500;
-      font-size: 18px;
-      line-height: 150%;
-      margin-left: 5px;
+      margin-left: 8px;
+      font-size: 14px;
+      line-height: 20px;
     }
   }
 
@@ -86,17 +79,19 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
+      gap: 8px;
 
       .days {
-        margin-bottom: 10px;
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
-        gap: 10px;
+        gap: 6px;
 
         .day {
-          background: #c4c4c4;
+          background: #e4e1e7;
           border-radius: 5px;
-          padding: 3px 7px;
+          padding: 2px 7px;
+          font-size: 13px;
         }
       }
     }
@@ -106,10 +101,21 @@
       border-radius: 5px;
       color: #fff;
       padding: 4px 8px;
+      font-size: 13px;
+    }
+  }
+
+  @media screen and (max-width: 1200px) {
+    .top {
+      display: none;
     }
 
-    &:last-child {
-      border-right: none;
+    .row {
+      grid-template-columns: minmax(0, 1fr);
+
+      &:first-of-type {
+        border-top: none;
+      }
     }
   }
 }

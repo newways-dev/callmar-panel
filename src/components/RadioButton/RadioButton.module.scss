@@ -1,20 +1,22 @@
 .radioButton {
   display: flex;
-  align-items: center;
-  gap: 20px;
+  align-items: flex-start;
+  gap: 12px;
 
   input {
+    flex-shrink: 0;
     cursor: pointer;
-    height: 20px;
-    width: 20px;
+    height: 18px;
+    width: 18px;
+    margin-top: 2px;
 
     accent-color: var(--red);
   }
 
   .label {
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 21px;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
   }
 
   .red {

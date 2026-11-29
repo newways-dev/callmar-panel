@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { ReactSVG } from 'react-svg'
+import { Link } from 'react-router-dom'
 import { Button, Input, LanguageSwitcher } from '../../components'
 import styles from './Register.module.scss'
 
@@ -16,7 +17,9 @@ export const Register = () => {
   ) : (
     <div className={styles.register}>
       <LanguageSwitcher floating />
-      <ReactSVG className={styles.close} src={close} />
+      <Link to='/login' className={styles.close}>
+        <ReactSVG src={close} />
+      </Link>
       <div className={styles.wrapper}>
         <p className={styles.title}>{t('Регистрация')}</p>
         <p className={styles.description}>

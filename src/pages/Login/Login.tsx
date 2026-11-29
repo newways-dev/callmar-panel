@@ -12,8 +12,8 @@ export const Login = () => {
   return (
     <div className={styles.login}>
       <LanguageSwitcher floating />
-      <Link to='/'>
-        <ReactSVG className={styles.close} src={close} />
+      <Link to='/' className={styles.close}>
+        <ReactSVG src={close} />
       </Link>
       <div className={styles.wrapper}>
         <p className={styles.title}>{t('Вход в личный кабинет')}</p>

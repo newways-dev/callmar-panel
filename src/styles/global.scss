@@ -7,6 +7,32 @@ body {
   font-family: var(--font-family);
 }
 
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+// every control reacts to the mouse and shows where the keyboard is
+button {
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+button:hover {
+  filter: brightness(0.93);
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -20,7 +46,7 @@ a {
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--red) #e3e3e3;
+  scrollbar-color: #c9c2cf transparent;
 }
 
 *::-webkit-scrollbar {
@@ -29,12 +55,11 @@ a {
 }
 
 *::-webkit-scrollbar-track {
-  background: #e3e3e3;
-  border-radius: 40px;
+  background: transparent;
 }
 
 *::-webkit-scrollbar-thumb {
-  background-color: var(--red);
+  background-color: #c9c2cf;
   border-radius: 40px;
 }
 
@@ -52,6 +77,12 @@ a {
 
   --border: #d6d6d6;
   --table: #eeeeee;
+  --card: #ffffff;
+  --line: #e7e3ea;
+  --muted: #6f6a73;
+  --soft: #faf8fb;
+  --field: #cdc7d3;
+  --radius: 8px;
   --panel-background: #eeeeee;
 
   --success: #81d880;

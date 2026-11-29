@@ -1,18 +1,20 @@
 .explanation {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
 
+  > :first-child {
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
   div {
-    font-weight: 500;
-    font-size: 18px;
-    line-height: 150%;
-
-    @media screen and (max-width: 1400px) {
-      font-size: 14px;
-    }
-
-    max-width: 780px;
+    min-width: 0;
+    max-width: 640px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: var(--muted);
 
     span {
       cursor: pointer;

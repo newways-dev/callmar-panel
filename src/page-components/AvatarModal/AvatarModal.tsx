@@ -20,6 +20,7 @@ export const AvatarModal = ({ className }: AvatarModalProps) => {
 
   return (
     <div className={clsx(styles.avatar, className)}>
+      <div className={styles.card}>
       <div className={styles.title}>
         <p>{t('Аватарка оператора')}</p>
         <ReactSVG onClick={() => dispatch(setAvatarModal(false))} src={close} />
@@ -40,6 +41,7 @@ export const AvatarModal = ({ className }: AvatarModalProps) => {
         <AvatarsSlider />
       </div>
       <ModalButtons />
+      </div>
     </div>
   )
 }

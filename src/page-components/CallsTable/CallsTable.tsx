@@ -31,13 +31,13 @@ export const CallsTable = ({ calls, className }: CellsTableProps) => {
         ) : (
           calls.map((call, index) => (
             <div className={styles.row} key={call.id}>
-              <div className={styles.cell}>{index + 1}</div>
-              <div className={styles.cell}>{call.site}</div>
-              <div className={styles.cell}>{formatDate(call.date)}</div>
-              <div className={styles.cell}>{formatTime(call.date)}</div>
-              <div className={styles.cell}>{call.clientPhone}</div>
-              <div className={styles.cell}>{call.managerPhone}</div>
-              <div className={styles.cell}>
+              <div className={styles.cell} data-label="№">{index + 1}</div>
+              <div className={styles.cell} data-label={t('Сайт')}>{call.site}</div>
+              <div className={styles.cell} data-label={t('Дата звонка')}>{formatDate(call.date)}</div>
+              <div className={styles.cell} data-label={t('Время звонка')}>{formatTime(call.date)}</div>
+              <div className={styles.cell} data-label={t('Номер клиента')}>{call.clientPhone}</div>
+              <div className={styles.cell} data-label={t('Номер менеджера')}>{call.managerPhone}</div>
+              <div className={styles.cell} data-label={t('Воспроизвести')}>
                 <Button className={styles.playButton} variant={Colors.Red}>
                   Play
                 </Button>

@@ -1,81 +1,86 @@
 .newWidget {
-  background: var(--background);
-  border-radius: 5px;
-  width: 70%;
+  width: 100%;
+  max-width: 640px;
+  margin: auto;
+  overflow: hidden;
+
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(20, 10, 30, 0.35);
 
   .title {
-    padding: 40px;
-    padding-bottom: 30px;
-    border-bottom: 3px solid var(--border);
-
-    svg {
-      cursor: pointer;
-    }
-
-    font-weight: 700;
-    font-size: 24px;
-    line-height: 28px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-  }
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--line);
 
-  svg {
-    width: 25px;
-    height: 25px;
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 26px;
+
+    > div {
+      flex-shrink: 0;
+      display: flex;
+    }
+
+    svg {
+      cursor: pointer;
+      width: 18px;
+      height: 18px;
+      fill: #8d8793;
+    }
   }
 }
 
 .wrapper {
-  padding: 40px;
-  padding-bottom: 100px;
-
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
   justify-content: space-between;
-
-  @media screen and (max-width: 1300px) {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 50px;
-
-    padding-left: 20px;
-    padding-right: 10px;
-  }
+  gap: 24px;
+  padding: 24px;
 
   p {
     font-weight: 500;
-    font-size: 18px;
-    line-height: 21px;
+    font-size: 15px;
+    line-height: 22px;
   }
 
   .address {
+    flex: 1 1 280px;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 8px;
+
+    p:last-child {
+      font-weight: 400;
+      font-size: 13px;
+      color: var(--muted);
+    }
 
     .input {
-      max-width: 427px;
-      height: 48px;
-      font-weight: 400;
-      font-size: 18px;
-      line-height: 21px;
-      padding-left: 25px;
-      border: 3px solid #b0b0b0;
-      border-radius: 5px;
+      width: 100%;
+    height: 42px;
+    padding: 0 14px;
+    font-size: 15px;
+    background: var(--card);
+    border: 1px solid var(--field);
+    border-radius: 6px;
     }
   }
 
   .toggles {
     display: flex;
-    align-items: center;
-    gap: 30px;
+    flex-wrap: wrap;
+    gap: 24px;
 
     .toggle {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      align-items: flex-start;
+      gap: 12px;
     }
   }
 }

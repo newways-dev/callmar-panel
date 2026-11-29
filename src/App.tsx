@@ -10,6 +10,7 @@ import {
   WidgetSettings,
   Widgets,
   WidgetSettingsView,
+  NotFound,
 } from './pages'
 import { AppLayout } from './layout/Layout'
 
@@ -29,7 +30,7 @@ function App() {
         <Route path="/widget-settings" element={<WidgetSettings />} />
         <Route path="/register" element={<Register />} />
         <Route path="/login" element={<Login />} />
-        <Route path="*" element={<h1>Not Found</h1>} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </Router>
   )

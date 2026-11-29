@@ -1,10 +1,16 @@
 .callSettings {
   .websiteName {
-    margin-top: 100px;
-    padding-bottom: 50px;
+    margin-top: 12px;
+
     input {
-      height: 48px;
-      margin-bottom: 15px;
+      width: 100%;
+      max-width: 360px;
+      height: 42px;
+      padding: 0 14px;
+
+      background: var(--card);
+      border: 1px solid var(--field);
+      border-radius: 6px;
     }
   }
 }

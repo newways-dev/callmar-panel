@@ -1,8 +1,7 @@
 .avatarSlider {
-  margin-top: 30px;
-  margin-bottom: 50px;
-  max-width: 800px;
   width: 100%;
+  margin-top: 16px;
+  padding-bottom: 14px;
 
   svg {
     cursor: pointer;
@@ -10,18 +9,41 @@
 
   .title {
     font-weight: 500;
-    font-size: 18px;
-    line-height: 21px;
+    font-size: 14px;
+    line-height: 20px;
   }
 
   .slider {
-    height: 200px;
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 12px;
+    padding-bottom: 18px;
 
-    .slick-slide {
+    > div:not([class*='slick']) {
+      flex-shrink: 0;
+    }
+
+    :global(.slick-list) {
+      flex: 1;
+      min-width: 0;
+    }
+
+    :global(.slick-slide) > div > * {
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 0 4px;
+    }
+
+    :global(.slick-slide) img {
+      width: 100%;
+      max-width: 60px;
+      border-radius: 50%;
+    }
+
+    :global(.slick-dots) {
+      bottom: -6px;
     }
   }
 }

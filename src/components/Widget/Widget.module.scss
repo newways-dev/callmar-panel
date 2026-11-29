@@ -1,15 +1,21 @@
 .widget {
-  margin: 30px;
+  margin: 20px 12px;
   display: flex;
   align-items: center;
   cursor: pointer;
 
-  height: 100px;
+  min-height: 100px;
+  max-width: 100%;
+
+  > img,
+  > div:last-child {
+    flex-shrink: 0;
+  }
 
   .message {
     margin-right: 35px;
-    max-width: 300px;
-    width: 100%;
+    max-width: 280px;
+    min-width: 0;
     backdrop-filter: blur(15px);
     border-radius: 5px;
     background: rgba(0, 0, 0, 0.7);
