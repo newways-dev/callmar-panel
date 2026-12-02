@@ -8,11 +8,9 @@ import logo from '../../assets/images/logo.png'
 import { Button } from '../../components'
 
 export interface SidebarProps
-  extends DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement> {
-  mobile?: boolean
-}
+  extends DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement> {}
 
-export const Sidebar = ({ mobile, className }: SidebarProps) => {
+export const Sidebar = ({ className }: SidebarProps) => {
   const { t } = useTranslation()
   const navigate = useNavigate()
   const { pathname } = useLocation()
@@ -31,16 +29,14 @@ export const Sidebar = ({ mobile, className }: SidebarProps) => {
         >
           {t('Звонки')}
         </Button>
-        {!mobile && (
-          <Button
-            onClick={() => navigate('/widgets')}
-            className={clsx(styles.button, {
-              [styles.active]: isActive('/widgets'),
-            })}
-          >
-            {t('Виджеты')}
-          </Button>
-        )}
+        <Button
+          onClick={() => navigate('/widgets')}
+          className={clsx(styles.button, {
+            [styles.active]: isActive('/widgets'),
+          })}
+        >
+          {t('Виджеты')}
+        </Button>
         <Button
           onClick={() => navigate('/statistics')}
           className={clsx(styles.button, {

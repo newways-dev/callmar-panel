@@ -40,7 +40,7 @@ export const MobileHeader = ({ className }: MobileHeaderProps) => {
           onClick={() => setOpen(false)}
           className={styles.mobileSidebarWrapper}
         >
-          <Sidebar mobile={true} className={styles.mobileSidebar} />
+          <Sidebar className={styles.mobileSidebar} />
         </div>
       )}
     </>
